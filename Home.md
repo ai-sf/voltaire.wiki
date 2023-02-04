@@ -9,13 +9,13 @@
     * `img`
     * `css`
     * `js`
-* `/Core`: Framework files, do not touch
-    * `Core/Database.php`
-    * `Core/ORM`
-    * `Core/View`
-    * `Core/Model`
-    * `Core/Controller`
-    * `Core/Routing`
+* `/Lepton`: Framework files, do not touch
+    * `Lepton/Database.php`
+    * `Lepton/ORM`
+    * `Lepton/View`
+    * `Lepton/Model`
+    * `Lepton/Controller`
+    * `Lepton/Routing`
     * `Core/Widgets`
     * `Core/Helpers`
 * `index.php`: index, do not touch
