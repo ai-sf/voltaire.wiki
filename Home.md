@@ -16,8 +16,8 @@
     * `Lepton/Model`
     * `Lepton/Controller`
     * `Lepton/Routing`
-    * `Core/Widgets`
-    * `Core/Helpers`
+    * `Lepton/Widgets`
+    * `Lepton/Helpers`
 * `index.php`: index, do not touch
 * `routes.php`: write routes here
 
