@@ -1,4 +1,11 @@
 # Welcome to the Voltaire wiki!
+
+## Meaning 
+Voltaire means Voting On Line Technology and Interactive Results Engine
+
+## Framework
+The used framework is Lepton, Lightweight and Efficient PHP Technology for Online Navigation.
+
 ## App structure
 * `/App`: Only php files, App content. Put app files here
     * `App/Config`: 
